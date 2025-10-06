@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>compressed_to_raw_cpu</name>
+  <version>0.1.0</version>
+  <description>CPU-only Pillow-based converter: sensor_msgs/CompressedImage -> sensor_msgs/Image (raw)</description>
+
+  <maintainer email="you@example.com">YourName</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+
+  <export/>
+</package>

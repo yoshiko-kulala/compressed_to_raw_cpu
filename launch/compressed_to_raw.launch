@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="compressed_to_raw_cpu" type="compressed_to_raw.py" name="compressed_to_raw_cpu" output="screen">
+    <param name="in_topic" value="/camera/image/compressed" />
+    <param name="out_topic" value="/camera/image_raw" />
+    <param name="encoding" value="rgb8" />
+    <param name="queue_size" value="1" />
+    <param name="buff_size" value="$(eval 2**22)" />
+  </node>
+</launch>
